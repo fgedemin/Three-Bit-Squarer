@@ -1,7 +1,7 @@
 # 3:6 Binary Squarer
 A combinational digital logic circuit that takes a 3-bit binary input (0 - 7) via DIP switches and outputs its 6-bit binary square (0 - 49) on LEDs using discrete TTL logic ICs.
 
-![3:6 Squarer Prototype](assets/396102062_6731103763622648_1917167926737716089_n.png)
+![3:6 Squarer Prototype](assets/prototype-angled.png)
 
 ## Truth Table
 |Decimal|Input (`x y z`)|Square|Output (`s5 s4 s3 s2 s1 s0)|
