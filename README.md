@@ -56,5 +56,5 @@ Simplified via Karnaugh Maps (K-Map) from the truth table above:
 - Prototype is built on solderless breadboards and requires a regulated 5V DC supply
 
 ## Documentation and Files
-- [Project Documentation](assets/coe128_b2_project.pdf) - full course documentation with K-map derivations, BOM, and simulation outputs
+- [Project Documentation](assets/coe128b_b2_project.pdf) - full course documentation with K-map derivations, BOM, and simulation outputs
 - [Logicly Interactive](assets/3bitsquarer.logicly) - Interactive Logic.ly circuit schematic
