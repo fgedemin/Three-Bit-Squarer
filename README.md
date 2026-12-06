@@ -38,8 +38,7 @@ Simplified via Karnaugh Maps (K-Map) from the truth table above:
 |5v power supply|1|
 
 ## Circuit Diagram
-
-![logisim circuit diagram](assets/Screenshot 2026-12-07 042648.png)
+![logisim circuit diagram](assets/Screenshot_2026-12-07_042648.png)
 
 ## Hardware Troubleshooting Notes
 - Early tests with a 3V battery underpowered the ICs, and a 9V battery caused erratic behavior; switching to a regulated 5V power supply stabilized logic levels
